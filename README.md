@@ -1,40 +1,45 @@
+# 📚 Python Web Scraping & QA Automation Project
 
-# Python Web Scraping Project
+A Python web scraping project that extracts book information from [Books to Scrape](https://books.toscrape.com/), stores the collected data in CSV and SQLite, and includes automated tests using Pytest.
 
-A Python web scraping application developed with Requests and BeautifulSoup to extract book information from Books to Scrape.
+This project demonstrates practical skills in web scraping, data extraction, database management, test automation, and quality assurance.
 
-## Project Overview
+## 🚀 Project Overview
 
-This project automatically extracts information from 50 pages of an online bookstore, collecting approximately 1,000 book records.
+The application navigates through the website's 50 pages and extracts information about 1,000 books.
 
-The extracted data is exported to CSV and stored in a SQLite database.
+For each book, it collects:
 
-The project also includes automated tests using Pytest.
+- **Title:** Book name.
+- **Price:** Listed price.
+- **Availability:** Stock availability.
+- **Rating:** Book rating.
 
-## Technologies
+The extracted information is exported to a CSV file and stored in a SQLite database.
 
-- Python 3.13
-- Requests
-- BeautifulSoup4
-- Pandas
-- SQLite
-- Pytest
-- Pytest-HTML
-- Git and GitHub
+## 🛠️ Technologies
 
-## Features
+- **Python 3** – Main programming language.
+- **Requests** – HTTP requests.
+- **BeautifulSoup4** – HTML parsing and data extraction.
+- **Pandas** – Data processing and CSV export.
+- **SQLite** – Data storage.
+- **Pytest** – Automated testing.
+- **Pytest-HTML** – HTML test reports.
+- **Git & GitHub** – Version control.
 
-- Automated web scraping.
-- Pagination handling.
-- Extraction of 1,000 books.
-- Book title and price extraction.
-- Availability and rating extraction.
-- CSV data export.
-- SQLite database storage.
-- Automated testing with Pytest.
-- HTML test report generation.
+## ✨ Features
 
-## Project Structure
+- Extracts data from multiple website pages.
+- Collects book titles, prices, availability, and ratings.
+- Handles pagination automatically.
+- Exports data to CSV format.
+- Stores records in a SQLite database.
+- Prevents duplicate records when saving data.
+- Includes automated tests to validate functionality.
+- Generates an HTML test report.
+
+## 📁 Project Structure
 
 ```text
 webscraping-python/
@@ -60,12 +65,12 @@ webscraping-python/
 └── README.md
 ```
 
-## Installation
+## ⚙️ Installation
 
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/RachelKle/webscraping-python.git
 ```
 
 Navigate to the project folder:
@@ -80,7 +85,7 @@ Create a virtual environment:
 python -m venv venv
 ```
 
-Activate the environment on Windows:
+Activate the virtual environment on Windows:
 
 ```bash
 venv\Scripts\activate
@@ -92,18 +97,22 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-## Run the project
+## ▶️ Run the Project
+
+Execute the main application:
 
 ```bash
 python main.py
 ```
 
-The extracted data will be saved in:
+The application will scrape the website and generate:
 
-- data/productos.csv
-- data/productos.db
+- `data/productos.csv`
+- `data/productos.db`
 
-## Run automated tests
+## 🧪 Automated Testing
+
+Run the test suite:
 
 ```bash
 pytest -v
@@ -115,20 +124,54 @@ Generate an HTML test report:
 pytest -v --html=reports/reporte.html --self-contained-html
 ```
 
-## Test Results
+Open `reports/reporte.html` in your browser to review the test results.
 
-Initial test execution:
+## ✅ Test Results
 
-- Total tests: 5
-- Passed: 5
-- Failed: 0
+Latest successful test execution:
 
-## Data Source
+| Metric | Result |
+|---|---:|
+| Total tests | 5 |
+| Passed | 5 |
+| Failed | 0 |
+| Execution status | PASSED |
 
-Books to Scrape:
+**Test coverage includes:**
 
-https://books.toscrape.com/
+- Database insertion.
+- Duplicate record prevention.
+- Book title validation.
+- Web scraping execution.
+- Validation of required book fields.
 
-## Author
+## 🎯 QA Automation Skills Demonstrated
 
-Python Web Scraping and QA Automation Portfolio Project.
+This project showcases practical experience with:
+
+- Python test automation.
+- Functional testing.
+- Data validation.
+- Database testing.
+- Automated test execution.
+- HTML test reporting.
+- Test organization and maintainability.
+- Version control with Git and GitHub.
+
+## 🌐 Data Source
+
+This project uses [Books to Scrape](https://books.toscrape.com/), a website designed for practicing web scraping.
+
+## 👩‍💻 Author
+
+**Raquel Klepache**
+
+GitHub: [@RachelKle](https://github.com/RachelKle)
+
+---
+
+*Developed as part of my continuous learning journey in Python, QA Automation, and software testing.*
+
+
+
+
